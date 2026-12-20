@@ -1,13 +1,18 @@
 # Same Reward, Different Skills
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4B44CE)](https://openreview.net/forum?id=m2KTgwDNGJ)
+[![arXiv](https://img.shields.io/badge/arXiv-2610.01908-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01908)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/Despaireyes613/learning-without-looking)
+
+Official code for *Same Reward, Different Skills: When Multimodal RL Learns to Look*, accepted at
+**ICLR 2027**.
+
 ![Eight task families: four coordinate-scene tasks (discovery, grounding, premise, label-swap) on top; a cued-readout chart, a header-cued table, a code matrix and sensor traces below](assets/task_gallery.png)
 
 *Eight of our nine task families: coordinate scenes on top, other formats below. You can't answer
 any of them without looking at the picture, which is more or less the whole point.*
 
-[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/Despaireyes613/learning-without-looking)
-
-The trained model and all the data are up on Hugging Face (the yellow badge right there). Grab
+The trained model and all the data are up on Hugging Face (the yellow badge at the top). Grab
 whatever you need.
 
 ## The short version
@@ -173,6 +178,22 @@ The section everyone skips until a number doesn't match. Save yourself the futur
 - Six printed values can't be rebuilt from the released files. The training-reward curve, for
   example, comes straight from the trainer's own log. `--check` owns up to this and reports them as
   not rebuildable.
+
+## Citation
+
+If you use this code or data, please cite the paper:
+
+```bibtex
+@inproceedings{ye2027samereward,
+  title     = {Same Reward, Different Skills: When Multimodal RL Learns to Look},
+  author    = {Ye, Haocun and Jiang, Xinlong and Chen, Qile and Wang, Bingyu
+               and Zhang, Teng and Chen, Shubai and Wu, Tingyu
+               and Zheng, Zhenkun and Chen, Yiqiang},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=m2KTgwDNGJ}
+}
+```
 
 ## Licence
 
